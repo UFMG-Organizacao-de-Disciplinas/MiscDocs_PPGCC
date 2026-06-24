@@ -27,11 +27,11 @@ A **SmartPrice** foi uma empresa de tecnologia brasileira nascida como **projeto
 
 - **Atuação e Produtos**
   - Desenvolveu soluções de software em diversas frentes:
-    - **Gestão e análise de desempenho** — planejamento de capacidade de infraestrutura de TI, incluindo um projeto de grande porte para a **Caixa Econômica Federal**
-    - **Comércio de conteúdo científico** — sistema de coleta, indexação, pesquisa e venda de artigos para a **Associação Médica de Minas Gerais**
-    - **Inteligência de varejo** — software de análise de cestas de compra, modelagem de demanda e otimização de preços para redes de supermercados (produto _Zeus_)
-    - **Monitoramento de sistemas** — participação no projeto **FreeMon** (financiado pelo CNPq), um sistema open source para monitoramento de desempenho em ambientes Unix
-    - **E-commerce** — desenvolvimento de plataformas de comércio eletrônico
+    - **Gestão e análise de desempenho** - planejamento de capacidade de infraestrutura de TI, incluindo um projeto de grande porte para a **Caixa Econômica Federal**
+    - **Comércio de conteúdo científico** - sistema de coleta, indexação, pesquisa e venda de artigos para a **Associação Médica de Minas Gerais**
+    - **Inteligência de varejo** - software de análise de cestas de compra, modelagem de demanda e otimização de preços para redes de supermercados (produto _Zeus_)
+    - **Monitoramento de sistemas** - participação no projeto **FreeMon** (financiado pelo CNPq), um sistema open source para monitoramento de desempenho em ambientes Unix
+    - **E-commerce** - desenvolvimento de plataformas de comércio eletrônico
 - **Perfil da Equipe**
   - Reuniu um time multidisciplinar com analistas de sistemas, gerentes de infraestrutura, administradores de redes, consultores técnicos e uma estrutura de gestão com CEO e gerente de marketing, além de vínculos com bolsistas e pesquisadores da UFMG.
 - **Síntese** A SmartPrice representou um modelo pioneiro de **empresa de tecnologia nascida da universidade**, combinando pesquisa aplicada, desenvolvimento de software e consultoria especializada para clientes de grande porte, sustentada pela parceria contínua com o ambiente acadêmico da UFMG.
